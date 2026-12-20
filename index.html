@@ -290,9 +290,9 @@
       <div class="eyebrow"><span class="dot"></span>Seoul National University · ML &amp; data</div>
       <h1>I build <span class="grad">machine learning</span> that runs on real data and real devices.</h1>
       <p class="lede">
-        I'm Dongkun Moon (문동건), a student at Seoul National University combining
-        computer science with business and economics. I work on on-device AI, applied
-        machine learning, and empirical research that asks what models can and can't measure.
+        I'm Dongkun Moon (문동건), a student at Seoul National University double-majoring in
+        computer science and business administration. I work on on-device AI, Android apps,
+        and empirical research that asks what models can and can't measure.
       </p>
       <div class="cta">
         <a class="btn btn-primary" href="#work">
@@ -307,9 +307,9 @@
 
       <div class="stats">
         <div class="stat"><b>25 KB</b><span>INT8 gait model on Android</span></div>
-        <div class="stat"><b>6 seasons</b><span>of NBA play-by-play analysed</span></div>
-        <div class="stat"><b>0.94 F1</b><span>on a 9%-positive imbalanced task</span></div>
-        <div class="stat"><b>11k+ lines</b><span>of Kotlin in GaitGuard</span></div>
+        <div class="stat"><b>906k</b><span>road junctions searched on the phone</span></div>
+        <div class="stat"><b>ONE store</b><span>team app released to users</span></div>
+        <div class="stat"><b>110 filings</b><span>in my thesis dataset</span></div>
       </div>
     </div>
   </header>
@@ -321,7 +321,7 @@
           <div class="sec-label">// selected work</div>
           <h2>Projects</h2>
         </div>
-        <p>From a production-style Android app to a research paper. Each project has its code, data and write-up on GitHub.</p>
+        <p>Android apps, on-device models and research. Public projects link to their code; the thesis and the meeting-place app are in private repositories.</p>
       </div>
 
       <article class="feature reveal">
@@ -329,7 +329,7 @@
           <div class="proj-top">
             <img class="proj-icon" src="assets/gaitguard-icon.png" alt="">
             <div>
-              <div class="tag">Android · On-device ML · 2026</div>
+              <div class="tag">Android · On-device ML · Spring 2026</div>
               <h3>GaitGuard</h3>
             </div>
           </div>
@@ -361,11 +361,97 @@
         </div>
       </article>
 
+      <article class="feature reveal" style="margin-top: 20px;">
+        <div class="feature-body">
+          <div class="proj-top">
+            <div>
+              <div class="tag">Android · Team of 4 · Fall 2026</div>
+              <h3>StyleMate</h3>
+            </div>
+          </div>
+          <p>
+            An AI fashion app built in Software Development Principles and Practice. Build a wardrobe
+            from photos, get outfits for the weather and your taste, refine them by chat, and preview
+            them with virtual try-on. Released on ONE store, with signed APKs on GitHub Releases.
+          </p>
+          <ul class="bullets">
+            <li>Wardrobe registration: garments detected in a photo get suggested names, categories and colours; virtual try-off separates clothes from a worn photo</li>
+            <li>Outfit recommendation from compatibility statistics learned on K-Fashion data and a masked-attribute Transformer, with chat edits that keep chosen items locked</li>
+            <li>Body measurements estimated from front and side photos plus height, and virtual try-on on your own photo or a built-in model</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Django</span><span class="chip">MySQL</span><span class="chip">MediaPipe</span><span class="chip">ONNX Runtime</span><span class="chip">Docker</span><span class="chip">k3s</span><span class="chip">Argo CD</span>
+          </div>
+          <div class="links">
+            <a class="link" href="https://m.onestore.co.kr/v2/ko-kr/app/0001012451">ONE store
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            <a class="link" href="https://github.com/snuhcs-course/swpp-2026-project-team-14">Code
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+          </div>
+        </div>
+        <div class="feature-media">
+          <img class="phone" src="assets/stylemate-select.jpg" alt="Selecting clothes detected in a worn photo" loading="lazy">
+          <img class="phone" src="assets/stylemate-wardrobe.jpg" alt="StyleMate wardrobe with category filters" loading="lazy">
+          <img class="phone" src="assets/stylemate-tryon.jpg" alt="A completed virtual try-on" loading="lazy">
+        </div>
+      </article>
+
+      <article class="feature reveal" style="margin-top: 20px;">
+        <div class="feature-body">
+          <div class="proj-top">
+            <div>
+              <div class="tag">Android · Algorithms · In progress</div>
+              <h3>사이쯤 (Saijjeum)</h3>
+            </div>
+          </div>
+          <p>
+            Two to six people enter where they start and whether they go by transit or car. The app
+            finds the place where the person with the longest trip still arrives soonest. The whole
+            search runs on the phone, so starting points never leave the device and it works offline.
+          </p>
+          <ul class="bullets">
+            <li>Ships 906,316 road junctions (8.2 MB) and 38,728 stops on 3,808 lines (1.4 MB) inside the app</li>
+            <li>Roads: Customizable Contraction Hierarchy plus best-first search, under 1 ms median on a laptop. Transit: RAPTOR-style scan, 17 ms per person</li>
+            <li>Checked against Dijkstra on 10,000 random queries, travel times measured against real bus and subway schedules, with CI for the engine and the app</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">MapLibre</span><span class="chip">Capacitor</span><span class="chip">OpenStreetMap</span>
+          </div>
+        </div>
+        <div class="feature-media">
+          <img class="phone" src="assets/saijjeum-start.jpg" alt="Three people entering their starting points" loading="lazy">
+          <img class="phone" src="assets/saijjeum-transit-result.jpg" alt="Meeting place found by subway" loading="lazy">
+          <img class="phone" src="assets/saijjeum-mixed-result.jpg" alt="Meeting place for subway and car together" loading="lazy">
+        </div>
+      </article>
+
       <div class="grid">
+        <article class="card reveal">
+          <div class="card-media contain"><img src="assets/thesis.jpg" alt="Thesis first page and extraction pipeline" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag">Research · Bachelor's thesis · Fall 2026</div>
+            <h3>Linking Pay Versus Performance Disclosures to Executive Incentive Plans</h3>
+            <p>
+              Supervised by Prof. U Kang. I define the task of linking the performance measures in US
+              pay-versus-performance disclosures to the actual incentive plans, with the source paragraph
+              for every condition, and evaluate retrieval, plan identification and field extraction step by step.
+            </p>
+            <div class="metric-row">
+              <div class="metric"><b>3.28% → 7.66%</b><span>top-10 recall with metric-name queries</span></div>
+              <div class="metric"><b>16 / 24</b><span>local-LLM values fully supported by citation audit</span></div>
+            </div>
+            <div class="chips">
+              <span class="chip">Python</span><span class="chip">Retrieval</span><span class="chip">Qwen (local LLM)</span><span class="chip">SEC filings</span>
+            </div>
+          </div>
+        </article>
+
         <article class="card reveal">
           <div class="card-media contain"><img src="assets/nba-spearman.jpg" alt="Rank correlation between attribution methods" loading="lazy"></div>
           <div class="card-body">
-            <div class="tag">Research · Senior capstone · 2026</div>
+            <div class="tag">Research · Graduation seminar · Spring 2026</div>
             <h3>Measuring the Unmeasurable</h3>
             <p>
               Do principled AI attribution methods agree on who contributed most to a team?
@@ -374,7 +460,7 @@
               of the estimated value, which is what principal-agent theory predicts.
             </p>
             <div class="metric-row">
-              <div class="metric"><b>ρ 0.11–0.49</b><span>cross-method agreement</span></div>
+              <div class="metric"><b>ρ 0.11 to 0.49</b><span>cross-method agreement</span></div>
               <div class="metric"><b>R² ≈ 0.07</b><span>behaviour → value</span></div>
             </div>
             <div class="chips">
@@ -384,6 +470,24 @@
               <a class="link" href="https://github.com/moondongkun/nba-team-attribution">Code &amp; paper
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media contain"><img src="assets/reroute.jpg" alt="Re:Route route screen and business model slide" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag">Service planning · Team · Fall 2026</div>
+            <h3>Re:Route</h3>
+            <p>
+              A barrier-free route map for wheelchair and stroller users, planned in Engineering Technology
+              and Society: a robot's LiDAR measures sidewalk width, slope and kerbs, user photos reviewed by AI
+              and people keep the map current, and a web MVP demonstrates routing and review. I owned the
+              revenue model and financials: a 21-sheet Excel model with pricing, 2027 to 2031 revenue,
+              income statement, balance sheet and break-even.
+            </p>
+            <div class="chips">
+              <span class="chip">Business model</span><span class="chip">Financial modelling</span><span class="chip">Excel</span>
             </div>
           </div>
         </article>
@@ -482,7 +586,7 @@
         <div class="skill reveal">
           <div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
           <h4>Mobile</h4>
-          <ul><li>Kotlin · Jetpack Compose</li><li>TensorFlow Lite · ML Kit</li><li>CameraX · Room · WorkManager</li></ul>
+          <ul><li>Kotlin · Jetpack Compose</li><li>TensorFlow Lite · ONNX Runtime · ML Kit</li><li>TypeScript · React · Capacitor</li></ul>
         </div>
         <div class="skill reveal">
           <div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
@@ -492,7 +596,7 @@
         <div class="skill reveal">
           <div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div>
           <h4>Web &amp; tooling</h4>
-          <ul><li>JavaScript · HTML / CSS</li><li>Flask · Selenium</li><li>Git · GitHub Actions</li></ul>
+          <ul><li>JavaScript · HTML / CSS</li><li>Django · MySQL · Docker · k3s</li><li>Git · GitHub Actions</li></ul>
         </div>
       </div>
     </div>
@@ -504,9 +608,10 @@
         <div class="sec-label">// about</div>
         <h2 style="margin-bottom: 22px;">Between the model and the decision</h2>
         <p>
-          I study at Seoul National University's College of Liberal Studies, where I combine
-          computer science with business administration. Most of my projects sit where those
-          meet: building models, then asking how far their outputs can be trusted.
+          I study at Seoul National University, double-majoring in computer science and business
+          administration. I want to understand technology deeply enough to build services with it,
+          and most of my projects sit where the two meet: building models and apps, then asking how
+          far their outputs can be trusted.
         </p>
         <p>
           On the engineering side, I care about getting ML onto real hardware, making it small, fast
@@ -516,29 +621,39 @@
       </div>
       <div class="timeline reveal">
         <div class="tl">
-          <time>2026</time>
-          <h4>Senior capstone: team attribution research</h4>
-          <p>RAPM, SHAP and Bayesian attribution on six NBA seasons</p>
+          <time>Dec 2026</time>
+          <h4>사이쯤: meeting-place app</h4>
+          <p>Personal project, on-device road and transit search</p>
         </div>
         <div class="tl">
-          <time>2026</time>
-          <h4>Mobile Computing: GaitGuard</h4>
+          <time>Fall 2026</time>
+          <h4>Bachelor's thesis</h4>
+          <p>Pay versus performance disclosures, supervised by Prof. U Kang</p>
+        </div>
+        <div class="tl">
+          <time>Fall 2026</time>
+          <h4>Software Development Principles and Practice: StyleMate</h4>
+          <p>Team of four, released on ONE store</p>
+        </div>
+        <div class="tl">
+          <time>Fall 2026</time>
+          <h4>Engineering Technology and Society: Re:Route</h4>
+          <p>Barrier-free route service, revenue model and financials</p>
+        </div>
+        <div class="tl">
+          <time>Spring 2026</time>
+          <h4>Mobile Computing and Applications: GaitGuard</h4>
           <p>On-device gait and posture monitoring for Android</p>
         </div>
         <div class="tl">
-          <time>2026</time>
-          <h4>Software Engineering Principles &amp; Practice</h4>
-          <p>Semester-long team software project (SWPP Team 14)</p>
-        </div>
-        <div class="tl">
-          <time>2025</time>
-          <h4>AI coursework</h4>
-          <p>Imbalanced classification and CNN robustness studies</p>
+          <time>Spring 2026</time>
+          <h4>Graduation seminar: team attribution research</h4>
+          <p>RAPM, SHAP and Bayesian attribution on six NBA seasons</p>
         </div>
         <div class="tl">
           <time>2020</time>
           <h4>Seoul National University</h4>
-          <p>College of Liberal Studies. First project: a Flask + Selenium photo scorer</p>
+          <p>Admitted to the College of Liberal Studies</p>
         </div>
       </div>
     </div>
